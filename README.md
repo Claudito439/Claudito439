@@ -1,4 +1,4 @@
-<h1 align="center">Claudio Marcel Vásquez</h1>
+<h1 align="center">Claudio Marcel Vasquez Vasquez</h1>
 <p align="center"><em>Full-Stack Developer</em></p>
 
 <p align="center">
@@ -79,5 +79,5 @@
 
 | Channel | Link |
 |---|---|
-| 💼 LinkedIn | [Claudio Marcel Vásquez](https://www.linkedin.com/in/claudio-marcel-vasquez-vasquez-7a5493234) |
+| 💼 LinkedIn | [Claudio Marcel Vasquez Vasquez](https://www.linkedin.com/in/claudio-marcel-vasquez-vasquez-7a5493234) |
 | 🐙 GitHub | [@Claudito439](https://github.com/Claudito439) |
